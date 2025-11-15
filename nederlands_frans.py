@@ -2,13 +2,11 @@ woorden ={ 'ik': 'je',
           'jij': 'te',
           'hij': 'il'}
 
-nl = input(f"wat betekent {woorden['ik']}?")
 
 
-
-
-
-if nl == 'ik':
-    print('goed gedaan!')
-else:
-    print('dat is niet goed!')
+for nedelandse_woord in woorden:
+    nl = input(f"wat betekent {woorden[nedelandse_woord]}?")
+    if nl == nedelandse_woord:
+        print('goed gedaan!')
+    else:
+        print('dat is niet goed!')
